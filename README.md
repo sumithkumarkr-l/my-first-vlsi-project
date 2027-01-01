@@ -33,3 +33,5 @@ A basic SystemVerilog testbench verifies:
 | Input B | 4-bit unsigned |
 | Output | 5-bit sum |
 | Architecture | Combinational |
+
+
