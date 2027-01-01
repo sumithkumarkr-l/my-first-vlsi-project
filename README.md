@@ -24,3 +24,12 @@ A basic SystemVerilog testbench verifies:
 - Add functional coverage
 - Develop a UVM-based testbench
 - Add assertions
+
+## Design Specifications
+
+| Parameter | Description |
+|---|---|
+| Input A | 4-bit unsigned |
+| Input B | 4-bit unsigned |
+| Output | 5-bit sum |
+| Architecture | Combinational |
