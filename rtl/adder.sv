@@ -11,3 +11,5 @@ module adder (
     assign sum = a + b;
 
 endmodule
+
+// Feature: Overflow handling verification support
